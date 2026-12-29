@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ByteForge-1.0.0-arm64-mac">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/release/ByteForge-1.0.0-arm64-mac.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
